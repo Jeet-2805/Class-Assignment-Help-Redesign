@@ -16,8 +16,21 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
-from api.resource.views import check
+from django.conf import settings
+from django.conf.urls.static import static
+
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/res', check, name='check'),
+    path("", include("web.apps.content.urls")),
+    path("customers/", include("web.apps.customers.urls")),
+    path("orders/", include("web.apps.orders.urls")),
+    path("payments/", include("web.apps.payments.urls")),
+    path("enquiries/", include("web.apps.enquiries.urls")),
+    path("dashboard/", include("web.apps.admin_web.urls")),
 ]
+
+if settings.DEBUG:
+    urlpatterns += static(
+        settings.MEDIA_URL,
+        document_root=settings.MEDIA_ROOT
+    )
