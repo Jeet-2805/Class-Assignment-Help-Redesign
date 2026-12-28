@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Orders | {{ site.name }}{% endblock %}
+{% block hero %}{% include "includes/page_header.html" with title="Orders" subtitle="Tell us what you need and attach your requirements." %}{% endblock %}
+
+{% block content %}
+<div class="text-center py-5">
+  <p class="lead text-muted">Order submission is coming soon.</p>
+  <a href="{% url 'content:home' %}" class="btn btn-primary">Back to home</a>
+</div>
+{% endblock %}

@@ -1,0 +1,43 @@
+{% load static %}
+<footer class="site-footer mt-auto">
+  <div class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="d-flex align-items-center gap-2 text-white fw-bold fs-5 mb-2" href="{% url 'content:home' %}">
+          <img src="{% static 'images/logo.svg' %}" alt="" width="32" height="32">
+          {{ site.name }}
+        </a>
+        <p class="small mb-0">{{ site.tagline }}. Explore our services, place an order and track your request, all in one place.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h2 class="h6 text-white">Quick links</h2>
+        <ul class="list-unstyled small mb-0">
+          <li><a href="{% url 'content:home' %}">Home</a></li>
+          <li><a href="{% url 'content:services' %}">Services</a></li>
+          <li><a href="{% url 'content:pricing' %}">Pricing</a></li>
+          <li><a href="{% url 'orders:new' %}">Place Order</a></li>
+          <li><a href="{% url 'enquiries:contact' %}">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h2 class="h6 text-white">Account</h2>
+        <ul class="list-unstyled small mb-0">
+          <li><a href="{% url 'customers:login' %}">Login</a></li>
+          <li><a href="{% url 'customers:register' %}">Register</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h2 class="h6 text-white">Contact us</h2>
+        <ul class="list-unstyled small mb-0">
+          <li><i class="bi bi-geo-alt"></i> {{ site.address }}</li>
+          <li><i class="bi bi-telephone"></i> <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></li>
+          <li><i class="bi bi-envelope"></i> <a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+          <li><i class="bi bi-clock"></i> {{ site.hours }}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom text-center small py-3">
+    &copy; {% now "Y" %} {{ site.name }}. All rights reserved.
+  </div>
+</footer>

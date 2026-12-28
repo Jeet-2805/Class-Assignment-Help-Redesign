@@ -1,0 +1,29 @@
+{% load static %}
+{% with current=request.resolver_match.view_name %}
+<nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="{% url 'content:home' %}">
+      <img src="{% static 'images/logo.svg' %}" alt="" width="36" height="36">
+      <span>{{ site.name }}</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-lg-4 me-auto">
+        <li class="nav-item"><a class="nav-link {% if current == 'content:home' %}active{% endif %}" href="{% url 'content:home' %}">Home</a></li>
+        <li class="nav-item"><a class="nav-link {% if current == 'content:services' %}active{% endif %}" href="{% url 'content:services' %}">Services</a></li>
+        <li class="nav-item"><a class="nav-link {% if current == 'content:pricing' %}active{% endif %}" href="{% url 'content:pricing' %}">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link {% if current == 'orders:new' %}active{% endif %}" href="{% url 'orders:new' %}">Place Order</a></li>
+        <li class="nav-item"><a class="nav-link {% if current == 'enquiries:contact' %}active{% endif %}" href="{% url 'enquiries:contact' %}">Contact</a></li>
+      </ul>
+      <div class="d-flex flex-column flex-lg-row gap-2 mt-3 mt-lg-0">
+        <a class="btn btn-outline-primary {% if current == 'customers:login' %}active{% endif %}" href="{% url 'customers:login' %}">Login</a>
+        <a class="btn btn-primary {% if current == 'customers:register' %}active{% endif %}" href="{% url 'customers:register' %}">Register</a>
+      </div>
+    </div>
+  </div>
+</nav>
+{% endwith %}

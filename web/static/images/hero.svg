@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Illustration of an assignment page with a green check mark">
+  <circle cx="240" cy="180" r="160" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="120" y="50" width="220" height="260" rx="16" fill="#ffffff"/>
+  <rect x="148" y="86" width="120" height="14" rx="7" fill="#2563eb"/>
+  <rect x="148" y="120" width="164" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="148" y="144" width="164" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="148" y="168" width="130" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="148" y="206" width="164" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="148" y="230" width="100" height="10" rx="5" fill="#cbd5e1"/>
+  <circle cx="318" cy="276" r="40" fill="#22c55e"/>
+  <path d="M299 276l14 14 27-29" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="rotate(35 392 150)">
+    <rect x="382" y="60" width="22" height="120" rx="4" fill="#facc15"/>
+    <rect x="382" y="60" width="22" height="22" rx="4" fill="#f472b6"/>
+    <polygon points="382,180 404,180 393,206" fill="#f1c9a5"/>
+  </g>
+</svg>

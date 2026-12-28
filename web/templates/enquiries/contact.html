@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Contact Us | {{ site.name }}{% endblock %}
+{% block hero %}{% include "includes/page_header.html" with title="Contact Us" subtitle="Questions about an order or our services?" %}{% endblock %}
+
+{% block content %}
+<div class="text-center py-5">
+  <p class="lead text-muted">The contact form is coming soon..</p>
+  <a href="{% url 'content:home' %}" class="btn btn-primary">Back to home</a>
+</div>
+{% endblock %}
